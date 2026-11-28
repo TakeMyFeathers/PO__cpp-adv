@@ -50,7 +50,7 @@ ostream& operator<<(ostream& left, const VectorOfVectors& right) {
 }
 
 istream& operator>>(istream& left, VectorOfVectors& right) {
-    int i = 0, j = 0;
+    int i = 0, j = right._size;
     double buffer[100];
 
     string line;

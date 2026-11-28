@@ -15,12 +15,12 @@ VectorNd::VectorNd() {
 }
 
 VectorNd::~VectorNd() {
-    cout << "zwalniam pamiec pod adresem: " << _liczby << endl;
+    // cout << "VectorNd::zwalniam pamiec pod adresem: " << _liczby << endl;
     delete[] _liczby;
 }
 
 VectorNd::VectorNd(const VectorNd& oryginal) {
-    cout << "Wywołanie konstruktora kopiującego" << endl;
+    // cout << "VectorNd::Wywołanie konstruktora kopiującego" << endl;
 
     _liczby = new double[oryginal._wymiar];
     _wymiar = oryginal._wymiar;
